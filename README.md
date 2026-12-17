@@ -6,10 +6,7 @@ In university team projects, I've worked on both sides of a web application with
 
 ## Contact
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/say-hello.svg">
-  <img src="./assets/say-hello.gif" alt="A little robot types ./say-hello and sends a paper plane to a mailbox">
-</picture>
+![A little robot types ./say-hello and sends a paper plane to a mailbox](./assets/say-hello.gif)
 
 [**d.semenyuk19@gmail.com**](mailto:d.semenyuk19@gmail.com) · [**LinkedIn**](https://linkedin.com/in/danielsemenyuk) · [**View my CV (PDF)**](./assets/Daniel_Semenyuk_CV.pdf)
 
