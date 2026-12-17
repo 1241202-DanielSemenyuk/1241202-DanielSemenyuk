@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="106" viewBox="0 0 1000 106">
+<title>Say hello — a terminal robot sends a paper plane to Daniel's mailbox</title>
+<style>
+@media(prefers-reduced-motion:no-preference){
+#bot{animation:hop 9s ease-in-out infinite}
+#eyes{animation:wink 4.5s linear infinite;transform-origin:68px 47px}
+#plane{animation:fly 9s linear infinite}
+#flag{animation:raise 9s ease-in-out infinite;transform-origin:947px 54px}
+#cursor{animation:move 9s steps(11,end) infinite,blink .85s steps(1) infinite}
+#typing{animation:type 9s steps(11,end) infinite}
+#spark{animation:shine 9s ease-out infinite;transform-origin:928px 43px}
+}
+@keyframes type{0%,6%{width:0}29%,94%{width:189px}100%{width:0}}
+@keyframes move{0%,6%{transform:translateX(-185px)}29%,94%{transform:translateX(0)}100%{transform:translateX(-185px)}}
+@keyframes blink{50%{opacity:0}}
+@keyframes hop{0%,29%,38%,100%{transform:translateY(0)}33%{transform:translateY(-9px)}}
+@keyframes wink{0%,46%,50%,100%{transform:scaleY(1)}48%{transform:scaleY(.08)}}
+@keyframes fly{
+0%,29%{opacity:0;transform:translate(390px,58px) rotate(-18deg) scale(.3)}
+33%{opacity:1;transform:translate(434px,40px) rotate(-18deg)}
+40%{transform:translate(517px,24px)}
+47%{transform:translate(600px,41px) rotate(21deg)}
+54%{transform:translate(682px,70px) rotate(7deg)}
+60%{transform:translate(752px,67px) rotate(-12deg)}
+66%{transform:translate(822px,47px) rotate(-12deg)}
+72%{transform:translate(890px,45px) scale(.8);opacity:1}
+75%,100%{transform:translate(919px,50px) scale(.1);opacity:0}}
+@keyframes raise{0%,72%,100%{transform:rotate(90deg)}76%,94%{transform:rotate(0)}}
+@keyframes shine{0%,73%,88%,100%{opacity:0;transform:scale(.3)}77%{opacity:1;transform:scale(1)}85%{opacity:0;transform:scale(1.25)}}
+</style>
+<defs><clipPath id="reveal"><rect id="typing" x="165" y="25" width="189" height="54"/></clipPath></defs>
+<rect width="1000" height="106" rx="18" fill="#0b0b0b"/>
+<ellipse cx="67" cy="87" rx="30" ry="3" fill="#343434"/>
+<g id="bot" fill="#f3f3f3" shape-rendering="crispEdges">
+<path d="M64 21h7v7h-7zM66 28h3v7h-3zM43 32h48v5h5v20h-5v5H43v-5h-5V37h5zM49 66h36v10H49zM48 77h12v5H48zM75 77h12v5H75z"/>
+<path fill="#888" d="M31 41h5v12h-5zM98 41h5v12h-5zM39 65h6v9h-6zM89 65h6v9h-6z"/>
+<rect x="46" y="39" width="42" height="16" rx="5" fill="#101010"/>
+<path id="eyes" d="M57 43h5v8h-5zM75 43h5v8h-5z"/>
+<path fill="#444" d="M56 69h8v3h-8z"/></g>
+<path d="M131 44l10 10-10 10" fill="none" stroke="#999" stroke-width="4"/>
+<text clip-path="url(#reveal)" x="165" y="63" fill="#fff" font-family="Courier New,monospace" font-size="28" font-weight="bold">./say-hello</text>
+<rect id="cursor" x="354" y="40" width="3" height="28" fill="#ccc"/>
+<path d="M398 57 Q500 -6 611 46 T786 58 Q852 34 910 50" fill="none" stroke="#777" stroke-width="2" stroke-dasharray="5 9"/>
+<g id="plane" transform="translate(618 44) rotate(18)"><path d="M-23-15L26 0-23 15-13 0Z" fill="#fafafa"/><path d="M-13 0L26 0-9 6-14 16Z" fill="#999"/></g>
+<g fill="#e9e9e9"><path d="M928 60h7v24h-7zM916 82h31v3h-31zM902 65V47a15 15 0 0 1 15-15h25a15 15 0 0 1 15 15v18z"/><path fill="#151515" d="M906 61V47a11 11 0 0 1 22 0v14z"/><path id="flag" fill="#989898" d="M945 56V19h20v11h-16v26z"/></g>
+<path id="spark" stroke="#fff" stroke-width="3" d="M891 24l-7-7m24 3-3-10m62 28 9-4m-10 22 9 4"/>
+</svg>

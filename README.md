@@ -4,6 +4,12 @@ I'm a third-year Computer Engineering student at the Instituto Superior de Engen
 
 In university team projects, I've worked on both sides of a web application with **TypeScript, React and Node.js**. I've also used **C** for process synchronization and **Java** for graph algorithms.
 
+## Contact
+
+![A little robot types ./say-hello and sends a paper plane to a mailbox](./assets/say-hello.svg)
+
+[**d.semenyuk19@gmail.com**](mailto:d.semenyuk19@gmail.com) · [**LinkedIn**](https://linkedin.com/in/danielsemenyuk) · [**View my CV (PDF)**](./assets/Daniel_Semenyuk_CV.pdf)
+
 ## Professional experience
 
 ### Impact Origin · Software Engineer (part-time, remote) · Aug 2026 - present
