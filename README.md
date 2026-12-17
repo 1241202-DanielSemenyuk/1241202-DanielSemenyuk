@@ -49,11 +49,11 @@ The project received an **Honorable Mention** at the ISEP Best Projects Ceremony
 
 ### How I use AI
 
-I use AI coding assistants every day, as a pair programmer and not a replacement for understanding the code:
+I use AI coding assistants every day. I set the direction and make the technical decisions.
 
-- I define the architecture and break the work into small, reviewable steps.
-- I read and review every change, and write tests to check the behaviour.
-- I take ownership of what ships: if I can't explain a line, it doesn't go in.
+- I break features into smaller tasks and give each assistant the context and constraints it needs.
+- I coordinate multiple assistants when tasks can run in parallel, then bring their work together.
+- I compare approaches, weigh the trade-offs and use tests to check that the result matches the intended behaviour.
 
 The stats below are from Tokscale.
 
