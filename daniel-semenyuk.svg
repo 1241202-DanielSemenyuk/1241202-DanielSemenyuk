@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="228" viewBox="0 0 960 228">
+<title>Daniel Semenyuk · Third-year Computer Engineering student at ISEP, Porto · Seeking a curricular internship</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".35"><stop stop-color="#0b1628"/><stop offset="1" stop-color="#162c45"/></linearGradient>
+<pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1.2" fill="#709bbd" opacity=".42"/></pattern>
+</defs>
+<style>
+@keyframes pulse{0%,100%{opacity:.85}50%{opacity:.12}}
+@media(prefers-reduced-motion:no-preference){#ring{animation:pulse 3s ease-in-out infinite}}
+</style>
+<rect width="960" height="228" rx="18" fill="url(#bg)"/>
+<path fill="url(#grid)" d="M660 0h286v228H660z"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="46" y="52" font-size="18" font-weight="600" letter-spacing="3.5" fill="#93b9dd">ISEP  /  PORTO, PORTUGAL</text>
+<text x="43" y="112" font-size="55" font-weight="700" letter-spacing="-2" fill="#f3f8ff">Daniel Semenyuk</text>
+<text x="46" y="151" font-size="24" fill="#d0dfed">Third-year Computer Engineering student</text>
+<circle id="ring" cx="54" cy="188" r="11" stroke="#61edcf" fill="none"/>
+<circle cx="54" cy="188" r="5" fill="#61edcf"/>
+<text x="76" y="195" font-size="21" font-weight="600" fill="#61edcf">Seeking a curricular internship</text>
+</g>
+<g fill="none" stroke-width="16">
+<path stroke="#ecf6ff" d="M712 66h35a48 48 0 0 1 0 96h-35z"/>
+<path stroke="#61edcf" d="M901 66h-53a24 24 0 0 0 0 48h25a24 24 0 0 1 0 48h-56"/>
+</g></svg>

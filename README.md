@@ -1,22 +1,24 @@
-![Daniel Semenyuk · Software Engineering](./rail-and-air.svg)
+![Daniel Semenyuk · Third-year Computer Engineering student at ISEP, Porto · Seeking a curricular internship](./daniel-semenyuk.svg)
 
-I'm Daniel, a Computer Engineering student at **ISEP** in Porto. I build web applications with **TypeScript, React and Node.js**. I also work with **Java and C** on graph algorithms and process synchronization.
+I'm looking for a **software development internship** as part of my degree at the Instituto Superior de Engenharia do Porto (ISEP). I'd like to work alongside experienced developers and learn how a team takes a feature from an initial idea to a release.
 
-## Currently building · LaPrizza
+In university team projects, I've worked on both sides of a web application with **TypeScript, React and Node.js**. I've also used **C** for process synchronization and **Java** for graph algorithms.
 
-On my fifth-semester team project, we're building a web app for a pizzeria. One challenge is deciding when to start each preparation step when several orders need the same equipment.
+## Selected projects and my contributions
 
-I built the scheduling workflow from the **Express REST API** to an interactive **React** timeline. Staff can move through the schedule to see which tasks are running at any moment. The project is still in development and the repository is private.
+### LaPrizza · Kitchen scheduling
 
-## Selected team projects
+*Fifth-semester team project · In progress · Private repository*
+
+When several orders need the same kitchen equipment, which task should start next? I connected the preparation scheduler to a REST API built with Express and added an interactive timeline in React. This let staff move through a schedule and see which tasks would run at the same time.
 
 ### [AIControl](https://github.com/1241202-DanielSemenyuk/AIControl) · Flight simulation
 
-I used shared memory and POSIX semaphores in C to keep simulated aircraft on the same time step. I also implemented TCP commands for pilot management and built a web dashboard for remote access logs.
+I used shared memory and POSIX semaphores in C to keep simulated aircraft on the same time step. I also wrote tests for process failures and built a web dashboard for remote access logs.
 
 ### [Railway Logistics](https://github.com/1241202-DanielSemenyuk/Railway-Logistics) · Network analysis
 
-I implemented and tested two graph algorithms in Java to identify key railway hubs and find the lowest-weight set of links connecting all stations. I also worked on Arduino light signals.
+I implemented and tested two graph algorithms in Java. One identified key railway hubs. The other found the lowest-weight set of links connecting all stations.
 
 ## AI tool usage
 
