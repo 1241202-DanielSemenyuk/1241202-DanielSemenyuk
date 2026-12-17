@@ -1,20 +1,22 @@
 ![Daniel Semenyuk · Software Engineering](./rail-and-air.svg)
 
-I'm Daniel, a software engineering student. I like working on problems where the order of events matters. If one aircraft finishes a simulation step early, how do you keep it from getting ahead of the others?
+I'm Daniel, a Computer Engineering student at **ISEP** in Porto. I build web applications with **TypeScript, React and Node.js**. I also work with **Java and C** on graph algorithms and process synchronization.
 
-Most of my work so far has been in **Java**, **C** and **SQL**. Here are two university team projects and the parts I built.
+## Currently building · LaPrizza
 
-## AIControl · Flight simulation
+On my fifth-semester team project, we're building a web app for a pizzeria. One challenge is deciding when to start each preparation step when several orders need the same equipment.
 
-I used shared memory and POSIX semaphores in C to keep simulation processes on the same time step. I also wrote tests for child process crashes and cleanup after interrupted runs.
+I built the scheduling workflow from the **Express REST API** to an interactive **React** timeline. Staff can move through the schedule to see which tasks are running at any moment. The project is still in development and the repository is private.
 
-On the application side, I implemented TCP commands for managing pilots and built a web dashboard for inspecting remote access logs.
+## Selected team projects
 
-## Railway logistics · Network analysis
+### [AIControl](https://github.com/1241202-DanielSemenyuk/AIControl) · Flight simulation
 
-I implemented a minimum spanning tree algorithm to find the lowest-weight set of links connecting all stations. I also added centrality analysis to identify important hubs, tested both features and integrated them into the user interface.
+I used shared memory and POSIX semaphores in C to keep simulated aircraft on the same time step. I also implemented TCP commands for pilot management and built a web dashboard for remote access logs.
 
-Beyond the network model, I worked on Arduino light signals and wrote an Oracle procedure that validates new electric locomotive models.
+### [Railway Logistics](https://github.com/1241202-DanielSemenyuk/Railway-Logistics) · Network analysis
+
+I implemented and tested two graph algorithms in Java to identify key railway hubs and find the lowest-weight set of links connecting all stations. I also worked on Arduino light signals.
 
 ## AI tool usage
 
