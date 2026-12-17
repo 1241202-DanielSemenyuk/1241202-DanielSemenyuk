@@ -20,16 +20,24 @@ I designed the booking engine to prevent double-booking with transactional slot 
 
 ### Screenshots
 
-<table>
-  <tr>
-    <td width="50%" align="center"><a href="assets/site-home.png"><img src="assets/site-home.png" alt="Studio homepage with a booking button and an artist drawing on a tablet"></a><br>Public website</td>
-    <td width="50%" align="center"><a href="assets/booking-flow.png"><img src="assets/booking-flow.png" alt="Booking form with a preferred date, budget and time of day"></a><br>Booking flow</td>
-  </tr>
-  <tr>
-    <td width="50%" align="center"><a href="assets/backoffice-calendar.png"><img src="assets/backoffice-calendar.png" alt="Monthly appointment calendar with weekly hours and blocked dates"></a><br>Back office: scheduling (demo data)</td>
-    <td width="50%" align="center"><a href="assets/backoffice-orders.png"><img src="assets/backoffice-orders.png" alt="Order list with products, totals, payment status and pickup actions"></a><br>Back office: orders (demo data)</td>
-  </tr>
-</table>
+<p align="center">
+  <a href="assets/site-home.png"><img width="49%" src="assets/site-home.png" alt="Studio homepage with a booking button and an artist drawing on a tablet"></a>
+  <a href="assets/booking-flow.png"><img width="49%" src="assets/booking-flow.png" alt="Booking form with a preferred date, budget and time of day"></a>
+  <br>
+  Public website · Booking flow
+</p>
+
+<p align="center">
+  <a href="assets/backoffice-calendar.png"><img width="100%" src="assets/backoffice-calendar.png" alt="Monthly appointment calendar with weekly hours and blocked dates"></a>
+  <br>
+  Back office: scheduling (demo data)
+</p>
+
+<p align="center">
+  <a href="assets/backoffice-orders.png"><img width="100%" src="assets/backoffice-orders.png" alt="Order list with products, totals, payment status and pickup actions"></a>
+  <br>
+  Back office: orders (demo data)
+</p>
 
 Screenshots use demo data. The client repository is private.
 
@@ -51,15 +59,14 @@ I implemented and tested two graph algorithms in Java. One identified key railwa
 
 The project received an **Honorable Mention** at the ISEP Best Projects Ceremony.
 
-## AI tool usage
-
-### How I use AI
+## How I use AI
 
 I use AI coding assistants every day. I set the direction and make the technical decisions.
 
 - I break features into smaller tasks and give each assistant the context and constraints it needs.
 - I coordinate multiple assistants when tasks can run in parallel, then bring their work together.
 - I compare approaches, weigh the trade-offs and use tests to check that the result matches the intended behaviour.
+- I read and review every change.
 
 The stats below are from Tokscale.
 
