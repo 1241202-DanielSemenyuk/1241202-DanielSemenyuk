@@ -20,17 +20,17 @@ I designed the booking engine to prevent double-booking with transactional slot 
 
 ### Screenshots
 
-<details>
-<summary>View screenshots (demo data)</summary>
-
 <p align="center">
-  <a href="assets/site-home.png"><img width="24%" src="assets/site-home.png" alt="Studio homepage with a booking button and an artist drawing on a tablet"></a>
-  <a href="assets/booking-flow.png"><img width="24%" src="assets/booking-flow.png" alt="Booking form with a preferred date, budget and time of day"></a>
-  <a href="assets/backoffice-calendar.png"><img width="24%" src="assets/backoffice-calendar.png" alt="Monthly appointment calendar with weekly hours and blocked dates"></a>
-  <a href="assets/backoffice-orders.png"><img width="24%" src="assets/backoffice-orders.png" alt="Order list with products, totals, payment status and pickup actions"></a>
+  <a href="assets/site-home.png"><img width="60%" src="assets/site-home.png" alt="Studio homepage with a booking button and an artist drawing on a tablet"></a>
+  <br>
+  Public website · click any image to enlarge · demo data
 </p>
 
-</details>
+<p align="center">
+  <a href="assets/booking-flow.png"><img width="24%" src="assets/booking-flow.png" alt="Booking form with a preferred date, budget and time of day"></a>&emsp;
+  <a href="assets/backoffice-calendar.png"><img width="24%" src="assets/backoffice-calendar.png" alt="Monthly appointment calendar with weekly hours and blocked dates"></a>&emsp;
+  <a href="assets/backoffice-orders.png"><img width="24%" src="assets/backoffice-orders.png" alt="Order list with products, totals, payment status and pickup actions"></a>
+</p>
 
 Screenshots use demo data. The client repository is private.
 
