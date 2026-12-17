@@ -6,7 +6,7 @@ In university team projects, I've worked on both sides of a web application with
 
 ## Contact
 
-![Daniel’s terminal: I write code and teach viola. Got an idea? Let's talk.](./assets/hello-terminal.svg)
+![Daniel’s terminal: Hi, I'm Daniel. Want to get in touch? Email me or connect on LinkedIn.](./assets/hello-terminal.svg)
 
 [**d.semenyuk19@gmail.com**](mailto:d.semenyuk19@gmail.com) · [**LinkedIn**](https://linkedin.com/in/danielsemenyuk) · [**View my CV (PDF)**](./assets/Daniel_Semenyuk_CV.pdf)
 
