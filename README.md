@@ -1,6 +1,6 @@
-![Daniel Semenyuk · Third-year Computer Engineering student at ISEP, Porto · Seeking a curricular internship](./daniel-semenyuk.svg)
+![Daniel Semenyuk · Computer Engineering · ISEP](./daniel-semenyuk.svg)
 
-I'm looking for a **software development internship** as part of my degree at the Instituto Superior de Engenharia do Porto (ISEP). I'd like to work alongside experienced developers and learn how a team takes a feature from an initial idea to a release.
+I'm a third-year Computer Engineering student at the Instituto Superior de Engenharia do Porto (ISEP), looking for a **software development internship** as part of my degree. I'd like to work alongside experienced developers and learn how a team takes a feature from an initial idea to a release.
 
 In university team projects, I've worked on both sides of a web application with **TypeScript, React and Node.js**. I've also used **C** for process synchronization and **Java** for graph algorithms.
 
